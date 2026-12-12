@@ -102,7 +102,7 @@ Issues and pull requests are welcome. If you change pins or add hardware support
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Remember to put your own name in the copyright line.
+MIT, see [LICENSE](LICENSE). 
 
 The sketch depends on the Arduino-ESP32 core and the LovyanGFX library, which have their own licenses.
 
